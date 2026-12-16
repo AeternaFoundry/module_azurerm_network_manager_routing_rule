@@ -60,7 +60,7 @@ EOT
         contains(["AddressPrefix", "ServiceTag"], v.destination.type)
       )
     ])
-    error_message = "must be one of: AddressPrefix, ServiceTag"
+    error_message = "must be one of: \"AddressPrefix\", \"ServiceTag\""
   }
   validation {
     condition = alltrue([
@@ -68,7 +68,7 @@ EOT
         contains(["Internet", "NoNextHop", "VirtualAppliance", "VirtualNetworkGateway", "VnetLocal"], v.next_hop.type)
       )
     ])
-    error_message = "must be one of: Internet, NoNextHop, VirtualAppliance, VirtualNetworkGateway, VnetLocal"
+    error_message = "must be one of: \"Internet\", \"NoNextHop\", \"VirtualAppliance\", \"VirtualNetworkGateway\", \"VnetLocal\""
   }
   validation {
     condition = alltrue([
